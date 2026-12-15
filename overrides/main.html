@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{#- This manual is no longer maintained: a notice on every page with a link to the new
+    manual at https://www.tgdrives.cz/docs/. partials/moved.html points the link at the
+    same page there (inline, so mkdocs.yml needs no change). -#}
+{% block announce %}
+  {%- set lang = i18n_page_locale | default(config.theme.language) -%}
+  <style>.md-banner a { color: inherit; text-decoration: underline; }</style>
+  {%- if lang == "en" %}
+  <strong>This manual is no longer updated.</strong>
+  The current version is at <a id="tgd-moved-link" data-lang="en" href="https://www.tgdrives.cz/docs/en/">www.tgdrives.cz/docs</a>.
+  {%- else %}
+  <strong>Tento manuál se již neaktualizuje.</strong>
+  Aktuální verze je na <a id="tgd-moved-link" data-lang="cs" href="https://www.tgdrives.cz/docs/cs/">www.tgdrives.cz/docs</a>.
+  {%- endif %}
+  {% include "partials/moved.html" %}
+{% endblock %}

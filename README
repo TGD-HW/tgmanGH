@@ -1,3 +1,7 @@
+NO LONGER MAINTAINED. The current TG Drives manual is at https://www.tgdrives.cz/docs/
+(source: company Gitea, repository tgd/tgman-zen). This MkDocs version is kept only as an archive;
+every page shows a notice with a link to the same page in the new manual.
+
 This project uses the following tools and extensions:
 - MkDocs Material (MIT License)
 - Glightbox (MIT License)
